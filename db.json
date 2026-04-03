@@ -1,0 +1,48 @@
+{
+    "profesores":[
+        {
+            "nombre": "Axel",
+            "Apellido": "Alayo",
+            "Materias": [
+                {
+                    "nombre": "Mate"
+                },
+                {
+                    "nombre": "Lengua"
+                },
+                {
+                    "nombre": "Fisica"
+                }
+            ]
+        }
+    ],
+    "alumno": [
+        {
+            "Nombre": "Juan",
+            "Apellido": "Inglesias",
+            "Promedio": 8.9
+        },
+        {
+           "Nombre": "Jhon",
+            "Apellido": "Mayta",
+            "Promedio": 10 
+        }
+    ],
+    "Cursos": [
+        {
+            "Nombre": "NodeJs desde 0",
+            "Duracion": 7,
+            "Dificultad": "Intermedio"
+        },
+        {
+            "Nombre": "React desde 0",
+            "Duracion": 5,
+            "Dificultad": "Basico"
+        },
+        {
+            "Nombre": "JavaScript desde 0",
+            "Duracion": 10,
+            "Dificultad": "Avanado"
+        }
+    ]
+}
